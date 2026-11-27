@@ -22,10 +22,10 @@ module "alb" {
 
   target_groups = {
     app = {
-      name_prefix     = "app-"
-      protocol        = "HTTP"
-      port            = 8000
-      target_type     = "instance"
+      name_prefix       = "app-"
+      protocol          = "HTTP"
+      port              = 8000
+      target_type       = "instance"
       create_attachment = false
 
       health_check = {

@@ -6,7 +6,7 @@ output "application_url" {
 output "rds_endpoint" {
   description = "RDS database endpoint address"
   value       = module.rds.db_instance_address
-}   
+}
 
 output "static_assets_bucket" {
   description = "S3 bucket name for static assets"

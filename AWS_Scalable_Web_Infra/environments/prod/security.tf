@@ -101,7 +101,7 @@ module "waf" {
     }
   }
 
- 
+
 }
 resource "aws_wafv2_web_acl_association" "alb" {
   resource_arn = module.alb.arn
